@@ -1,4 +1,4 @@
-# Sistema de Cadastro de Usuários em Java
+# Sistema de Cadastro
 
 Projeto simples de **cadastro e autenticação de usuários** desenvolvido em **Java**, com **criptografia de senha** e **integração com banco de dados PostgreSQL**.
 
